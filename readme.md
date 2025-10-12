@@ -10,6 +10,6 @@ This project implements three variants of the Naive Bayes classifier from scratc
 * Bernoulli Naive Bayes — binary features (presence / absence)
 * Multinomial Naive Bayes — counts or frequency features (e.g. text data, bag-of-words)
 
-These implementations are tested on the Spambase datasets to compare their behavior and performance.
+These implementations are tested on the Spambase dataset to compare their behavior and performance.
 
 For implementation and results see: various_naive_bayes_approaches.ipynb
